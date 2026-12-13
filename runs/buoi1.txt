@@ -1,0 +1,23 @@
+Helpdesk Agent — Buổi 1
+========================
+
+Câu hỏi 1: Đơn hàng MM-1001 đang ở đâu?
+Ý định: order_status
+Số bước: 2
+Lý do dừng: final_answer
+Công cụ: lookup_order({"order_id": "MM-1001"}) -> {"created_at": "2026-12-10", "estimated_delivery": "2026-12-15", "items": [{"name": "Bình nước tre 600 ml", "quantity": 1, "sku": "MM-BAM-001"}], "order_id": "MM-1001", "status": "Đang giao"}
+Agent: Đơn hàng MM-1001 hiện Đang giao. Dự kiến giao: 2026-12-15.
+
+Câu hỏi 2: Bình nước tre 600 ml còn hàng không?
+Ý định: product_or_inventory
+Số bước: 2
+Lý do dừng: final_answer
+Công cụ: lookup_inventory({"product_or_sku": "Bình nước tre 600 ml"}) -> {"name": "Bình nước tre 600 ml", "sku": "MM-BAM-001", "stock": 18, "unit": "cái"}
+Agent: Bình nước tre 600 ml: hiện còn 18 cái trong kho.
+
+Câu hỏi 3: Tôi muốn hoàn tiền cho đơn MM-1002.
+Ý định: return_or_refund
+Số bước: 1
+Lý do dừng: final_answer
+Công cụ: không gọi
+Agent: Mình đã nhận diện yêu cầu đổi trả hoặc hoàn tiền. Bản demo chưa có công cụ xử lý yêu cầu này; vui lòng liên hệ nhân viên hỗ trợ.
