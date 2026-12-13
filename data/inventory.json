@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "sku": "MM-BAM-001",
+      "name": "Bình nước tre 600 ml",
+      "stock": 18,
+      "unit": "cái"
+    },
+    {
+      "sku": "MM-COT-002",
+      "name": "Khăn bếp cotton hữu cơ",
+      "stock": 7,
+      "unit": "cái"
+    },
+    {
+      "sku": "MM-GLS-003",
+      "name": "Hộp đựng thực phẩm thủy tinh",
+      "stock": 0,
+      "unit": "cái"
+    }
+  ]
+}
